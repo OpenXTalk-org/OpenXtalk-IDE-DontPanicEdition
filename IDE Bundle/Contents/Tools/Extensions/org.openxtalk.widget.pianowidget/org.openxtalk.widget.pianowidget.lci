@@ -27,6 +27,8 @@ import module org.openxtalk.widget.pianowidget
   handler getAccidentalsColor() returns String
   handler setNaturalsColor(in pTonicAndScale as String) returns nothing
   handler getNaturalsColor() returns String
+  handler setClickedHiliteColor(in pTonicAndScale as String) returns nothing
+  handler getClickedHiliteColor() returns String
   handler setBorderWidth(in pBorderWidth as Number) returns nothing
   handler OnStopEditing() returns optional any
   handler OnSave(out rProperties as Array) returns optional any
